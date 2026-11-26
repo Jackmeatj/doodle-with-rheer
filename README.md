@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Doodle with Rheer
 
 A beginner-friendly art gallery web app made with React + Vite, Express and Docker.
