@@ -1,0 +1,15 @@
+services:
+  doodle-with-rheer:
+    build: .
+    container_name: doodle-with-rheer
+    ports:
+      - "3000:3000"
+    environment:
+      # Change this before publishing the site; use a strong password.
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-change-me-before-publishing}
+      DATA_DIR: /app/data
+      UPLOAD_DIR: /app/uploads
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+    restart: unless-stopped
